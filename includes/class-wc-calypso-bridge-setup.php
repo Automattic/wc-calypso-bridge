@@ -511,6 +511,7 @@ class WC_Calypso_Bridge_Setup {
 
 		add_action( 'woocommerce_init', function () {
 
+			// Jetpack modules that are on by default must also be listed here, because this list replaces the site's module list on new stores.
 			$active_modules = array(
 				'manage',
 				'masterbar',
@@ -545,6 +546,8 @@ class WC_Calypso_Bridge_Setup {
 				'blaze',
 				'account-protection',
 				'stats',
+				'activity-log',
+				'monetize',
 			);
 
 			$sharing_options = array(
