@@ -153,11 +153,20 @@ export default async function updateTranslations() {
 				continue;
 			}
 
-			const LANG_FILENAME = `languages/wc-calypso-bridge-${ LANG_WP_LOCALE }.po`;
+			// The API gives a variant set the same wp_locale as its default set
+			// (German (Formal) comes back as de_DE), so writing both to that name
+			// lets the variant overwrite the default. WordPress names variant
+			// locales with the set's slug: de_DE_formal.
+			const WP_LOCALE =
+				'default' === LANG_SLUG
+					? LANG_WP_LOCALE
+					: `${ LANG_WP_LOCALE }_${ LANG_SLUG }`;
+
+			const LANG_FILENAME = `languages/wc-calypso-bridge-${ WP_LOCALE }.po`;
 			const poUrl = `https://translate.wordpress.com/projects/woocommerce/wc-calypso-bridge/${ LANG_LOCALE }/${ LANG_SLUG }/export-translations/?format=po`;
 
 			info(
-				`Downloading ${ LANG_NAME } (${ LANG_LOCALE }/${ LANG_SLUG } → ${ LANG_WP_LOCALE })...`
+				`Downloading ${ LANG_NAME } (${ LANG_LOCALE }/${ LANG_SLUG } → ${ WP_LOCALE })...`
 			);
 
 			try {
