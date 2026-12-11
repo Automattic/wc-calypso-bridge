@@ -7,7 +7,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T07:53:32+00:00\n"
+"POT-Creation-Date: 2026-12-11T12:46:01+00:00\n"
 "PO-Revision-Date: 2026-10-14 13:55:05+0000\n"
 "Language: nl\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
@@ -123,27 +123,27 @@ msgstr "Je gebruikt momenteel een gratis proefversie! <a href=\"%s\">Upgrade naa
 msgid "Browse Extensions"
 msgstr "Door extensies bladeren"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:95
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:132
 msgid "Add your products. Show off your products or services and get ready to start selling – add your product info, images, and descriptions."
 msgstr "Producten toevoegen. Laat je producten of diensten zien en maak je klaar om te beginnen met verkopen – voeg je productinformatie, afbeeldingen en beschrijvingen toe."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:89
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:126
 msgid "Import your products. Show off your products or services and get ready to start selling – import your existing product info, images, and descriptions."
 msgstr "Importeer je producten. Laat je producten of diensten zien en maak je klaar om te beginnen met verkopen – importeer je bestaande productinformatie, afbeeldingen en beschrijvingen."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:79
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:116
 msgid "Add products"
 msgstr "Producten toevoegen"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:76
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:113
 msgid "Import products"
 msgstr "Producten importeren"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:66
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:103
 msgid "Add your products"
 msgstr "Voeg je producten toe"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:63
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:100
 msgid "Import your products"
 msgstr "Importeer je producten"
 
@@ -390,10 +390,6 @@ msgstr "Keer je cheque uit aan …"
 #: store-on-wpcom/inc/wc-calypso-bridge-cheque-defaults.php:15
 msgid "Pay for this order by check."
 msgstr "Met cheque betalen voor deze bestelling."
-
-#: store-on-wpcom/inc/wc-calypso-bridge-add-bacs-accounts.php:92
-msgid "An invalid setting value was passed."
-msgstr "Er is een ongeldige instellingswaarde doorgevoerd."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:118
 msgid "Cannot create order note, please try again."
