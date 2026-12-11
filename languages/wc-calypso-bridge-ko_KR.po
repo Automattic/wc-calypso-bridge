@@ -7,7 +7,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T07:53:38+00:00\n"
+"POT-Creation-Date: 2026-12-11T12:46:05+00:00\n"
 "PO-Revision-Date: 2025-03-19 09:54:03+0000\n"
 "Language: ko_KR\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -121,29 +121,29 @@ msgstr "현재 무료 평가판을 사용 중입니다! 전체 기능을 이용�
 
 #: includes/templates/html-admin-page-addons-landing-page.php:27
 msgid "Browse Extensions"
-msgstr "확장 기능 둘러보기"
+msgstr "확장 프로그램 찾아보기"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:95
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:132
 msgid "Add your products. Show off your products or services and get ready to start selling – add your product info, images, and descriptions."
 msgstr "상품을 추가하세요. 제품 및 서비스를 선보이고 판매를 시작할 준비를 하세요. 제품 정보, 이미지, 설명을 추가하세요."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:89
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:126
 msgid "Import your products. Show off your products or services and get ready to start selling – import your existing product info, images, and descriptions."
 msgstr "상품을 가져오세요. 제품 및 서비스를 선보이고 판매를 시작할 준비를 하세요. 기존 제품 정보, 이미지, 설명을 가져오세요."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:79
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:116
 msgid "Add products"
 msgstr "상품 추가"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:76
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:113
 msgid "Import products"
 msgstr "상품 불러오기"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:66
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:103
 msgid "Add your products"
 msgstr "상품 추가"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:63
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:100
 msgid "Import your products"
 msgstr "상품 가져오기"
 
@@ -390,10 +390,6 @@ msgstr "...에게 수표 발행"
 #: store-on-wpcom/inc/wc-calypso-bridge-cheque-defaults.php:15
 msgid "Pay for this order by check."
 msgstr "수표로 이 주문을 결제합니다."
-
-#: store-on-wpcom/inc/wc-calypso-bridge-add-bacs-accounts.php:92
-msgid "An invalid setting value was passed."
-msgstr "잘못된 설정값이 전달되었습니다."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:118
 msgid "Cannot create order note, please try again."

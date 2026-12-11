@@ -7,7 +7,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T07:53:38+00:00\n"
+"POT-Creation-Date: 2026-12-11T12:46:06+00:00\n"
 "PO-Revision-Date: 2025-03-18 15:54:02+0000\n"
 "Language: ru\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
@@ -121,29 +121,29 @@ msgstr "Сейчас для вас действует бесплатный пр�
 
 #: includes/templates/html-admin-page-addons-landing-page.php:27
 msgid "Browse Extensions"
-msgstr "Просмотр расширений"
+msgstr "Загрузить расширения"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:95
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:132
 msgid "Add your products. Show off your products or services and get ready to start selling – add your product info, images, and descriptions."
 msgstr "Добавьте товары. Демонстрируйте свои товары и услуги и готовьтесь к началу продаж: загрузите сведения о товарах, изображения и описания."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:89
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:126
 msgid "Import your products. Show off your products or services and get ready to start selling – import your existing product info, images, and descriptions."
 msgstr "Импортируйте товары. Демонстрируйте свои товары и услуги и готовьтесь к началу продаж: импортируйте сведения о товарах, изображения и описания."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:79
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:116
 msgid "Add products"
 msgstr "Добавить товары"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:76
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:113
 msgid "Import products"
 msgstr "Импорт товаров"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:66
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:103
 msgid "Add your products"
 msgstr "Добавить товары"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:63
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:100
 msgid "Import your products"
 msgstr "Импортировать товары"
 
@@ -390,10 +390,6 @@ msgstr "Выпишите чек на имя..."
 #: store-on-wpcom/inc/wc-calypso-bridge-cheque-defaults.php:15
 msgid "Pay for this order by check."
 msgstr "Оплатите этот заказ чеком."
-
-#: store-on-wpcom/inc/wc-calypso-bridge-add-bacs-accounts.php:92
-msgid "An invalid setting value was passed."
-msgstr "Применено неверное значение настройки."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:118
 msgid "Cannot create order note, please try again."

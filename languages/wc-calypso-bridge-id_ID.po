@@ -7,7 +7,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-12T07:53:35+00:00\n"
+"POT-Creation-Date: 2026-12-11T12:46:03+00:00\n"
 "PO-Revision-Date: 2025-03-25 09:54:03+0000\n"
 "Language: id\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
@@ -121,29 +121,29 @@ msgstr "Anda sedang menggunakan percobaan gratis. Agar dapat mengakses seluruh f
 
 #: includes/templates/html-admin-page-addons-landing-page.php:27
 msgid "Browse Extensions"
-msgstr "Jelajahi ekstensi"
+msgstr "Jelajahi Ekstensi"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:95
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:132
 msgid "Add your products. Show off your products or services and get ready to start selling – add your product info, images, and descriptions."
 msgstr "Tambahkan produk Anda. Tampilkan produk atau layanan Anda dan bersiaplah berjualan – tambahkan info, gambar, dan deskripsi produk Anda."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:89
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:126
 msgid "Import your products. Show off your products or services and get ready to start selling – import your existing product info, images, and descriptions."
 msgstr "Impor produk Anda. Tampilkan produk atau layanan Anda dan bersiaplah berjualan – impor info, gambar, dan deskripsi produk yang sudah ada."
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:79
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:116
 msgid "Add products"
 msgstr "Tambahkan produk"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:76
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:113
 msgid "Import products"
 msgstr "Impor produk"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:66
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:103
 msgid "Add your products"
 msgstr "Tambahkan produk Anda"
 
-#: includes/tasks/class-wc-calypso-task-headstart-products.php:63
+#: includes/tasks/class-wc-calypso-task-headstart-products.php:100
 msgid "Import your products"
 msgstr "Impor produk Anda"
 
@@ -390,10 +390,6 @@ msgstr "Arahkan pembayaran cek Anda ke..."
 #: store-on-wpcom/inc/wc-calypso-bridge-cheque-defaults.php:15
 msgid "Pay for this order by check."
 msgstr "Bayar pesanan ini dengan cek."
-
-#: store-on-wpcom/inc/wc-calypso-bridge-add-bacs-accounts.php:92
-msgid "An invalid setting value was passed."
-msgstr "Nilai pengaturan tidak valid diberikan."
 
 #: store-on-wpcom/api/class-wc-calypso-bridge-send-invoice-controller.php:118
 msgid "Cannot create order note, please try again."
