@@ -135,8 +135,7 @@ export default async function updateTranslations() {
 			if (
 				LANG_NAME === undefined ||
 				LANG_LOCALE === undefined ||
-				LANG_SLUG === undefined ||
-				LANG_WP_LOCALE === undefined
+				LANG_SLUG === undefined
 			) {
 				error(
 					'Missing required properties in language data. Skipping...'
@@ -144,15 +143,21 @@ export default async function updateTranslations() {
 				continue;
 			}
 
-			const LANG_FILENAME = `languages/wc-calypso-bridge-${
-				LANG_WP_LOCALE || LANG_LOCALE
-			}.po`;
+			// WordPress loads translation files by its own locale name, so a
+			// set without one (Swiss French, fr-ch, for example) would produce
+			// files no site ever loads.
+			if ( ! LANG_WP_LOCALE ) {
+				warning(
+					`Skipping ${ LANG_NAME } (${ LANG_LOCALE }/${ LANG_SLUG }): it has no WordPress locale.`
+				);
+				continue;
+			}
+
+			const LANG_FILENAME = `languages/wc-calypso-bridge-${ LANG_WP_LOCALE }.po`;
 			const poUrl = `https://translate.wordpress.com/projects/woocommerce/wc-calypso-bridge/${ LANG_LOCALE }/${ LANG_SLUG }/export-translations/?format=po`;
 
 			info(
-				`Downloading ${ LANG_NAME } (${ LANG_LOCALE }/${ LANG_SLUG } → ${
-					LANG_WP_LOCALE || LANG_LOCALE
-				})...`
+				`Downloading ${ LANG_NAME } (${ LANG_LOCALE }/${ LANG_SLUG } → ${ LANG_WP_LOCALE })...`
 			);
 
 			try {
