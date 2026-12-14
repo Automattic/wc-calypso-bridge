@@ -548,6 +548,11 @@ class WC_Calypso_Bridge_Setup {
 				'stats',
 				'activity-log',
 				'monetize',
+				'ai',
+				'backup',
+				'podcast',
+				'protect-dashboard',
+				'seo-dashboard',
 			);
 
 			$sharing_options = array(
