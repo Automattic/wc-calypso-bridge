@@ -24,7 +24,7 @@ This section describes how to install the plugin and get it working.
 
 = 2.11.13 =
 * Turn on the rest of Jetpack's default modules for new Commerce stores: Jetpack AI, Backup, Podcast, Protect and SEO (#1662)
-* Ship informal German as de_DE, matching WooCommerce, and add formal German as de_DE_formal (#1663)
+* Ship informal German as de_DE, matching WooCommerce, and add formal German as de_DE_formal (#1661)
 * Stop shipping Swiss French files WordPress never loads, and skip translation sets that have no WordPress locale (#1660)
 
 = 2.11.12 =
