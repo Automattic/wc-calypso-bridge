@@ -1,6 +1,6 @@
 {
   "name": "automattic/wc-calypso-bridge",
-  "version": "v2.11.12",
+  "version": "v2.11.13",
   "license": "GPL-2.0-or-later",
   "autoload": {
     "files": [
